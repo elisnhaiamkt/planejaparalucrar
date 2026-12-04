@@ -43,7 +43,7 @@
   const PRODUTO_RASTREAMENTO_PADRAO = {
     id: "planejar_para_lucrar_turma_4",
     nome: "Planejar para Lucrar",
-    valor: 2000,
+    valor: 1000,
     moeda: "BRL",
   };
   const LOCATIONS_RASTREAMENTO = {
