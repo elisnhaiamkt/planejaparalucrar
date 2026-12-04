@@ -59,7 +59,7 @@
       vagas: 10,
     },
     links: {
-      checkout_hotmart: "https://pay.hotmart.com/X106411510P",
+      checkout_hotmart: "https://pay.hotmart.com/K108793265M",
       whatsapp_grupo_vip: "https://chat.whatsapp.com/JfPpVMzVl1U6pW0Z3qGoP7",
       whatsapp_equipe: "https://wa.me/5547984657656?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Planejar%20para%20Lucrar%20-%20Turma%204",
       instagram: "https://www.instagram.com/elisnhaiaconsultoria/",
