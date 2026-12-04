@@ -15,7 +15,7 @@
 
   "hero": {
     "tarja_superior": "Grupo Estratégico Online · Inscrições abertas",
-    "meta_curta": "Apenas 10 empresárias (os) • 4 encontros ao vivo • Consultoria  com Elis Nhaia",
+    "meta_curta": "Apenas 10 empresárias (os) • 3 encontros online em grupo + 1 individual • Consultoria com Elis Nhaia",
     "escassez": "VAGAS LIMITADAS · 10 por turma",
     "headline": "Planejar para Lucrar",
     "subheadline": "Pare de administrar problemas. Comece a construir uma empresa que cresce com direcionamento.",
@@ -76,7 +76,7 @@
 
   "metodo": {
     "eyebrow": "O programa",
-    "titulo": "4 encontros ao vivo. Saia com um plano claro para executar.",
+    "titulo": "3 encontros online em grupo + 1 individual com a Elis. Saia com um plano claro para executar.",
     "intro": "Não é curso. Não é palestra. É um grupo estratégico onde você trabalha o seu negócio com a Elis facilitando, provocando e apontando o que você não está conseguindo ver de dentro.",
     "etapas": [
       {
@@ -188,24 +188,24 @@
   "investimento": {
     "eyebrow": "Investimento",
     "titulo": "Quanto custa o Planejar para Lucrar?",
-    "comparativo": "Uma consultoria individual com a Elis custa R$ 18.000. O Planejar para Lucrar entrega 4 encontros ao vivo: 3 em grupo e 1 individual exclusivo, pelo valor de:",
+    "comparativo": "Uma consultoria individual com a Elis custa R$ 18.000. O Planejar para Lucrar entrega 4 encontros online ao vivo, 3 em grupo e 1 individual exclusivo com a Elis, pelo valor de:",
     "opcoes": [
       {
         "tipo": "parcelado",
         "label": "Parcelado na Hotmart",
-        "valor": "12x de R$ 200",
+        "valor": "12x de R$ 100",
         "nota": "checkout seguro para pagamento parcelado.",
         "destaque": false
       },
       {
         "tipo": "vista",
         "label": "Pix à vista — melhor opção",
-        "valor": "R$ 2.000",
+        "valor": "R$ 1.000",
         "nota": "10% de desconto no Pix · é só chamar a equipe.",
         "destaque": true
       }
     ],
-    "rodape": "Consultoria individual com a Elis: R$ 18.000. Você acessa o mesmo nível de trabalho estratégico por R$ 2.000.",
+    "rodape": "Consultoria individual com a Elis: R$ 18.000. Você acessa o mesmo nível de trabalho estratégico por R$ 1.000.",
     "escassez": "Após completar as 10 vagas da turma, você precisará aguardar a abertura da próxima.",
     "cta_botao": "Pagar parcelado na Hotmart",
     "cta_pix_botao": "Pagar via Pix com 10% de desconto",
